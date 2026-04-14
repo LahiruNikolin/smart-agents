@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartAgents.si — Premium Domain For Sale</title>
+  <meta name="description" content="SmartAgents.si is a premium, brandable domain available for acquisition. Perfect for AI, real estate, insurance, and automation platforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #080c14;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.07);
+      --accent: #6366f1;
+      --accent2: #8b5cf6;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --glow: rgba(99,102,241,0.25);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ── BACKGROUND ORBS ── */
+    .bg-orbs {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: 0.18;
+    }
+    .orb-1 {
+      width: 600px; height: 600px;
+      background: var(--accent);
+      top: -200px; left: -150px;
+    }
+    .orb-2 {
+      width: 500px; height: 500px;
+      background: var(--accent2);
+      bottom: -100px; right: -100px;
+    }
+    .orb-3 {
+      width: 300px; height: 300px;
+      background: #06b6d4;
+      top: 50%; left: 55%;
+      transform: translate(-50%, -50%);
+    }
+
+    /* ── LAYOUT ── */
+    .wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .nav-logo {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .nav-badge {
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(99,102,241,0.15);
+      color: #a5b4fc;
+      border: 1px solid rgba(99,102,241,0.3);
+      padding: 6px 14px;
+      border-radius: 100px;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      text-align: center;
+      padding: 80px 0 60px;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #a5b4fc;
+      margin-bottom: 28px;
+      background: rgba(99,102,241,0.1);
+      border: 1px solid rgba(99,102,241,0.25);
+      padding: 6px 16px;
+      border-radius: 100px;
+    }
+    .domain-name {
+      font-size: clamp(52px, 10vw, 96px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      background: linear-gradient(135deg, #e0e7ff 0%, #a5b4fc 40%, #7c3aed 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 24px;
+    }
+    .hero-sub {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto 48px;
+      line-height: 1.7;
+      font-weight: 400;
+    }
+    .hero-sub strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* ── PRICE CARD ── */
+    .price-card {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 56px;
+      box-shadow: 0 0 80px var(--glow);
+      margin-bottom: 80px;
+    }
+    .price-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .price-amount {
+      font-size: 56px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #f1f5f9, #a5b4fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+    }
+    .price-note {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 16px 40px;
+      border-radius: 12px;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      transition: opacity 0.2s, transform 0.2s;
+      box-shadow: 0 4px 32px rgba(99,102,241,0.4);
+    }
+    .cta-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+    .cta-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .cta-sub a {
+      color: #a5b4fc;
+      text-decoration: none;
+    }
+    .cta-sub a:hover { text-decoration: underline; }
+
+    /* ── DIVIDER ── */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0 0 72px;
+    }
+
+    /* ── USE CASES ── */
+    .section-label {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 48px;
+      color: var(--text);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover {
+      border-color: rgba(99,102,241,0.4);
+      transform: translateY(-3px);
+    }
+    .card-icon {
+      font-size: 28px;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .card-desc {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ── WHY THIS DOMAIN ── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-bottom: 80px;
+    }
+    .why-item {
+      text-align: center;
+      padding: 24px 16px;
+    }
+    .why-value {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #e0e7ff, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .why-desc {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ── FOOTER CTA ── */
+    .footer-cta {
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 56px 32px;
+      margin-bottom: 48px;
+      box-shadow: 0 0 60px var(--glow);
+    }
+    .footer-cta h2 {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .footer-cta p {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 32px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: rgba(148,163,184,0.5);
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .hero { padding: 48px 0 40px; }
+      .price-card { padding: 32px 32px; }
+      .price-amount { font-size: 44px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <nav>
+    <span class="nav-logo">SmartAgents.si</span>
+    <span class="nav-badge">For Sale</span>
+  </nav>
+
+  <main class="wrapper">
+
+    <!-- HERO -->
+    <section class="hero">
+      <span class="hero-eyebrow">Premium Domain Available</span>
+      <div class="domain-name">SmartAgents.si</div>
+      <p class="hero-sub">
+        A <strong>sharp, memorable brand</strong> built for the era of intelligent automation —
+        ready to anchor your next product, platform, or company.
+      </p>
+
+      <div class="price-card">
+        <span class="price-label">Asking Price</span>
+        <span class="price-amount">$20,000</span>
+        <span class="price-note">One-time acquisition · Full ownership transfer</span>
+        <a href="mailto:nikolinlahiru@gmail.com?subject=Inquiry%3A%20SmartAgents.si&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20SmartAgents.si.%20Could%20we%20discuss%20the%20details%3F%0A%0AThanks" class="cta-btn">
+          Make an Offer
+        </a>
+        <span class="cta-sub">
+          Or reach us directly at <a href="mailto:nikolinlahiru@gmail.com">nikolinlahiru@gmail.com</a>
+        </span>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- USE CASES -->
+    <section>
+      <p class="section-label">Industry Fit</p>
+      <h2 class="section-title">Built for many verticals</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <span class="card-icon">🤖</span>
+          <div class="card-title">AI &amp; Automation</div>
+          <div class="card-desc">Perfect for AI agent platforms, autonomous workflow tools, and next-gen LLM-powered products.</div>
+        </div>
+        <div class="card">
+          <span class="card-icon">🏠</span>
+          <div class="card-title">Real Estate</div>
+          <div class="card-desc">A natural fit for smart property platforms, agent marketplaces, and PropTech startups.</div>
+        </div>
+        <div class="card">
+          <span class="card-icon">📋</span>
+          <div class="card-title">Insurance</div>
+          <div class="card-desc">Insurance tech, broker platforms, and comparison tools thrive under an authoritative brand like this.</div>
+        </div>
+        <div class="card">
+          <span class="card-icon">💼</span>
+          <div class="card-title">Sales &amp; CRM</div>
+          <div class="card-desc">Sales intelligence, SDR automation, and agent coaching tools have a natural home here.</div>
+        </div>
+        <div class="card">
+          <span class="card-icon">🎧</span>
+          <div class="card-title">Customer Support</div>
+          <div class="card-desc">Conversational AI, helpdesk automation, and smart support agents — the name says it all.</div>
+        </div>
+        <div class="card">
+          <span class="card-icon">📊</span>
+          <div class="card-title">HR &amp; Recruiting</div>
+          <div class="card-desc">Talent platforms, recruitment automation, and intelligent hiring agents looking for a strong identity.</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- WHY THIS DOMAIN -->
+    <section>
+      <p class="section-label">Why SmartAgents.si</p>
+      <h2 class="section-title">A domain that works hard for you</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-value">2 words</div>
+          <div class="why-desc">Short, punchy, and instantly understood — no hyphens, no numbers.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-value">Broad</div>
+          <div class="why-desc">Spans AI, real estate, insurance, and sales — keeps your options open.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-value">Timely</div>
+          <div class="why-desc">The AI agent market is projected to reach $47B by 2030 — the timing is right.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-value">.si</div>
+          <div class="why-desc">A clean ccTLD readable as "Smart Intelligence" — unique and memorable globally.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER CTA -->
+    <section class="footer-cta">
+      <h2>Ready to make it yours?</h2>
+      <p>Secure a domain that builds instant brand credibility in a high-growth market.</p>
+      <a href="mailto:nikolinlahiru@gmail.com?subject=Inquiry%3A%20SmartAgents.si&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20SmartAgents.si.%20Could%20we%20discuss%20the%20details%3F%0A%0AThanks" class="cta-btn">
+        Contact to Acquire
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 SmartAgents.si &nbsp;·&nbsp; Domain available for acquisition
+  </footer>
+
+</body>
+</html>
