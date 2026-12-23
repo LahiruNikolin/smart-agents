@@ -123,7 +123,7 @@
       border-radius: 100px;
     }
     .domain-name {
-      font-size: clamp(52px, 10vw, 96px);
+      font-size: clamp(36px, 10vw, 96px);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1;
@@ -180,8 +180,18 @@
       font-size: 13px;
       color: var(--muted);
     }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 12px;
+      width: 100%;
+    }
     .cta-btn {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       background: linear-gradient(135deg, var(--accent), var(--accent2));
       color: #fff;
       font-size: 16px;
@@ -190,12 +200,25 @@
       border-radius: 12px;
       text-decoration: none;
       letter-spacing: 0.01em;
-      transition: opacity 0.2s, transform 0.2s;
+      white-space: nowrap;
+      transition: opacity 0.2s, transform 0.2s, border-color 0.2s, background 0.2s;
       box-shadow: 0 4px 32px rgba(99,102,241,0.4);
     }
     .cta-btn:hover {
       opacity: 0.9;
       transform: translateY(-2px);
+    }
+    .cta-btn-secondary {
+      background: rgba(99,102,241,0.08);
+      color: #e0e7ff;
+      border: 1px solid rgba(99,102,241,0.4);
+      box-shadow: none;
+      padding: 15px 39px;
+    }
+    .cta-btn-secondary:hover {
+      opacity: 1;
+      background: rgba(99,102,241,0.16);
+      border-color: rgba(165,180,252,0.55);
     }
     .cta-sub {
       font-size: 13px;
@@ -328,8 +351,18 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 600px) {
       .hero { padding: 48px 0 40px; }
-      .price-card { padding: 32px 32px; }
+      .domain-name { font-size: clamp(32px, 9.5vw, 52px); }
+      .price-card {
+        width: 100%;
+        padding: 32px 24px;
+      }
       .price-amount { font-size: 44px; }
+      .cta-row {
+        flex-direction: column;
+      }
+      .cta-row .cta-btn {
+        width: 100%;
+      }
     }
   </style>
 </head>
@@ -359,11 +392,16 @@
 
       <div class="price-card">
         <span class="price-label">Asking Price</span>
-        <span class="price-amount">$20,000</span>
+        <span class="price-amount">$18,000</span>
         <span class="price-note">One-time acquisition · Full ownership transfer</span>
-        <a href="mailto:nikolinlahiru@gmail.com?subject=Inquiry%3A%20SmartAgents.si&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20SmartAgents.si.%20Could%20we%20discuss%20the%20details%3F%0A%0AThanks" class="cta-btn">
-          Make an Offer
-        </a>
+        <div class="cta-row">
+          <a href="https://www.atom.com/view/name/smartagents.si" class="cta-btn" target="_blank" rel="noopener noreferrer">
+            Buy on Atom
+          </a>
+          <a href="mailto:nikolinlahiru@gmail.com?subject=Inquiry%3A%20SmartAgents.si&body=Hi%2C%0A%0AI%27m%20interested%20in%20acquiring%20SmartAgents.si.%20Could%20we%20discuss%20the%20details%3F%0A%0AThanks" class="cta-btn cta-btn-secondary">
+            Make an Offer
+          </a>
+        </div>
         <span class="cta-sub">
           Or reach us directly at <a href="mailto:nikolinlahiru@gmail.com">nikolinlahiru@gmail.com</a>
         </span>
